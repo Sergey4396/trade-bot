@@ -86,7 +86,7 @@ INSTRUMENTS = [
                                     'offset_sell': 0.40,
                                     'total_orders': 25,
                                     'min_qty': 6,
-                                    'max_qty': 100,
+                                    'max_qty': 130,
                                     'lots_mode': 'custom',
                                     'lots_conditions': [
                                     {'min': None, 'max': None, 'buy_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,], 'sell_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]},
@@ -120,7 +120,7 @@ INSTRUMENTS = [
             'ticker': 'TNH7',
             'ref_price': 'last_close',
             'step': 1,
-            'offset_buy': 3,
+            'offset_buy': 6,
             'offset_sell': 6,
             'total_orders': 25,
             'min_qty': 1,
