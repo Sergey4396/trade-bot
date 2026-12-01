@@ -138,7 +138,7 @@ INSTRUMENTS = [
             'ticker': 'GKH7',
             'ref_price': 'last_close',
             'step': 1,
-            'offset_buy': 10,
+            'offset_buy': 12,
             'offset_sell': 8,
             'total_orders': 40,
             'min_qty': 1,
