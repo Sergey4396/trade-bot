@@ -86,7 +86,7 @@ INSTRUMENTS = [
                                     'offset_sell': 0.40,
                                     'total_orders': 25,
                                     'min_qty': 6,
-                                    'max_qty': 130,
+                                    'max_qty': 100,
                                     'lots_mode': 'custom',
                                     'lots_conditions': [
                                     {'min': None, 'max': None, 'buy_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,], 'sell_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]},
