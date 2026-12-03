@@ -82,7 +82,7 @@ INSTRUMENTS = [
                                     'ticker': 'S1Z6',
                                     'ref_price': 'last_trade',
                                     'step': 0.2,
-                                    'offset_buy': 0.40,
+                                    'offset_buy': 0.60,
                                     'offset_sell': 0.40,
                                     'total_orders': 25,
                                     'min_qty': 6,
