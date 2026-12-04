@@ -151,6 +151,25 @@ INSTRUMENTS = [
             'run_at': {'weekdays': '07:01', 'weekend': '10:01'},
         },
 
+{
+            'account': 'acc1',
+            'figi': 'FMVID0327000',
+            'ticker': 'MVH7',
+            'ref_price': 'last_trade',
+            'step': 5,
+            'offset_buy': 5,
+            'offset_sell': 5,
+            'total_orders': 25,
+            'min_qty': 1,
+            'max_qty': 100,
+            'lots_mode': 'custom',
+            'lots_conditions': [
+            {'min': None, 'max': None, 'buy_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,], 'sell_array': [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,]},
+            ],
+            'lots_default': [1,],
+            'run_at': {'weekdays': '07:01', 'weekend': '10:01'},
+        },
+
 
 {
             'account': 'acc1',
