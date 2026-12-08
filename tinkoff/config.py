@@ -48,7 +48,7 @@ INSTRUMENTS = [
             'offset_sell': 4,
             'total_orders': 25,
             'min_qty': 1,
-            'max_qty': 1840,
+            'max_qty': 1940,
             'lots_mode': 'custom',
             'lots_conditions': [
             {'min': None, 'max': None, 'buy_array': [5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,], 'sell_array': [5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,]},
@@ -67,7 +67,7 @@ INSTRUMENTS = [
                     'offset_sell': 4,
                     'total_orders': 25,
                     'min_qty': 1,
-                    'max_qty': 1200,
+                    'max_qty': 1900,
                     'lots_mode': 'custom',
                     'lots_conditions': [
                     {'min': None, 'max': None, 'buy_array': [5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,], 'sell_array': [5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,]},
